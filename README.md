@@ -8,6 +8,12 @@ Failure is treated as signal, not noise. Most experiments are designed to be rep
 
 **Research site:** [Intelligence Research Project](https://sunghunkwag.github.io/) · [Recursive self-improvement: definition, history, and how to test a claim](https://sunghunkwag.github.io/research/recursive-self-improvement/)
 
+## Featured open-source benchmark
+
+**[RSI-Bench — benchmark for recursive self-improvement and AI agent evaluation](https://github.com/sunghunkwag/rsi-bench)** · MIT · [Runnable verification example](https://github.com/sunghunkwag/rsi-bench#try-it-self-reported-success-vs-verified-answers) · [Research note](https://sunghunkwag.github.io/research/rsi-bench/)
+
+Explore six evaluation axes, reproduce a toy example of false success claims, or contribute an independent verification case. If the project is useful, consider starring it to follow updates.
+
 ## Auditing self-improving AI systems
 
 When a self-improving system also writes or selects the test that admits its changes, a gain can pass without being real. In June 2026 I filed 27 issues in 23 open-source self-improving AI projects looking for exactly that: an optimizer that never touched its target, a selection mode that kept the worst candidates, a mean-score gate that accepted evaluator gaming while a task regressed, held-out answers leaking into search.
