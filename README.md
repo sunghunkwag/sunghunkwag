@@ -14,6 +14,15 @@ Failure is treated as signal, not noise. Most experiments are designed to be rep
 
 Explore six evaluation axes, reproduce a toy example of false success claims, or contribute an independent verification case. If the project is useful, consider starring it to follow updates.
 
+## Merged upstream contributions
+
+Two contributions to Microsoft's open-source [SkillOpt](https://github.com/microsoft/SkillOpt) repository have been merged:
+
+- [PR #390](https://github.com/microsoft/SkillOpt/pull/390) — opt-in leave-one-out edit ablation for accepted gate trials.
+- [PR #423](https://github.com/microsoft/SkillOpt/pull/423) — preserving a decided sleep cycle when an edit-ablation replay fails.
+
+These contributions concern validation and attribution in self-improving agent workflows. My independent benchmark for related evaluation questions is [RSI-Bench](https://github.com/sunghunkwag/rsi-bench); the upstream merges do not imply endorsement of that project.
+
 ## Auditing self-improving AI systems
 
 When a self-improving system also writes or selects the test that admits its changes, a gain can pass without being real. In June 2026 I filed 27 issues in 23 open-source self-improving AI projects looking for exactly that: an optimizer that never touched its target, a selection mode that kept the worst candidates, a mean-score gate that accepted evaluator gaming while a task regressed, held-out answers leaking into search.
